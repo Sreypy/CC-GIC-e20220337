@@ -13,7 +13,7 @@
 ![AZ-A EBS volume and completed snapshot](images/02-ebs-aza-and-snap.jpg)
 
 ## 3. AZ-A Failure & Cross-AZ Recovery in AZ-B
-![AZ-A terminated and AZ-B recovered volume](images/03-aza-terminated.png)
+![AZ-A terminated and AZ-B recovered volume](images/03-aza-terminated.jpg)
 ![Recovered data verified in the us-east-1b terminal](images/04-ebs-azb-recovered.jpg)
 
 ## 4. Selective-Public S3 Policy (`public/*` vs `private/*`)
